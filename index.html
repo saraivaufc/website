@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Materialize - Compiled and minified CSS-->
+    <link rel="stylesheet" href="static/css/materialize-0.95.3/css/materialize.min.css">
+
+
+    <!-- Font Awesome Icon - CSS-->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="static/css/style.css">
+    <title>Marciano Saraiva | Geospatial Product and Intelligence for Agriculture, ESG, and Rural Credit</title>
+
+    <!-- Open Graph-->
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:type" content="website">
+    <meta name="author" content="Marciano Machado Saraiva">
+    <meta property="og:title"
+        content="Marciano Saraiva | Geospatial Product and Intelligence for Agriculture, ESG, and Rural Credit">
+    <meta name="description"
+        content="Marciano Saraiva, founder of i2Geo. He leads geospatial intelligence products used by banks, insurers, and agribusiness companies to decide on credit, risk, and ESG compliance.">
+    <meta property="og:description"
+        content="Marciano Saraiva, founder of i2Geo. He leads geospatial intelligence products used by banks, insurers, and agribusiness companies to decide on credit, risk, and ESG compliance." />
+    <meta name="keywords"
+        content="Marciano Saraiva, Marciano Machado Saraiva, i2Geo, Crop Monitor, Serasa Experian, rural credit, ESG, geospatial intelligence, product leadership, MapBiomas, Agrosatelite, remote sensing">
+
+    <script type="application/ld+json" id="person-jsonld">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Marciano Machado Saraiva",
+        "alternateName": "Marciano Saraiva",
+        "url": "https://www.saraiva.dev",
+        "image": "https://www.saraiva.dev/static/img/Marciano Saraiva.png",
+        "jobTitle": "Founder and Technical Director",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "i2Geo Geospatial Intelligence",
+            "url": "https://i2geo.com"
+        },
+        "sameAs": [
+            "https://linkedin.com/in/saraivadev",
+            "https://github.com/saraivaufc",
+            "https://orcid.org/0000-0002-4697-5239"
+        ]
+    }
+    </script>
+
+    <meta property="og:url" content="https://www.saraiva.dev">
+    <meta property="article:publisher" content="https://www.saraiva.dev">
+    <meta property="og:image" content="https://www.saraiva.dev/static/img/Marciano Saraiva.png">
+
+    <link rel="apple-touch-icon" sizes="57x57" href="static/img/favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="static/img/favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="static/img/favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="static/img/favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="static/img/favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="static/img/favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="static/img/favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="static/img/favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="static/img/favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="static/img/favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="static/img/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="static/img/favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="static/img/favicon/favicon-16x16.png">
+    <link rel="manifest" href="static/img/favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="static/img/favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <!--if lt IE 9script(src='//html5shim.googlecode.com/svn/trunk/html5.js')
+    -->
+    <meta name="robots" content="index, follow">
+</head>
+
+<body>
+    <div class="lang-switch" role="group" data-i18n-attr="aria-label:ui.language" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true"
+            data-i18n-attr="aria-label:ui.english" aria-label="English">EN</button>
+        <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false"
+            data-i18n-attr="aria-label:ui.portuguese" aria-label="Portuguese">PT</button>
+    </div>
+    <!-- Navigation -->
+    <nav class="hide-on-small-only">
+        <ul class="side-nav fixed section table-of-contents">
+            <li class="logo text-center">
+                <img src="static/img/my_photo.png" width="150px" height="150px" alt="Marciano Saraiva" />
+                <a data-i18n-attr="aria-label:nav.homeAria" aria-label="Go to the top of the page" href="#intro"
+                    class="brand-logo ">
+                    <h1>Marciano Saraiva</h1>
+                    <span class="light" data-i18n="nav.role">Founder and Technical Director at i2Geo</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.aboutAria" aria-label="Go to the About section" href="#about"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-social-person small"></i>
+                    <span data-i18n="nav.about">About</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.impactAria" aria-label="Go to the Impact section" href="#impacto"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-action-dashboard small"></i>
+                    <span data-i18n="nav.impact">Impact</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.experienceAria" aria-label="Go to the Professional Experience section"
+                    href="#backgroud" class="waves-effect waves-dark ">
+                    <i class="mdi-action-trending-up small"></i>
+                    <span data-i18n="nav.experience">Experience</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.resultsAria" aria-label="Go to the Results section" href="#projects"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-av-web small"></i>
+                    <span data-i18n="nav.results">Results</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.howAria" aria-label="Go to the How I work section" href="#habilidades"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-av-equalizer small"></i>
+                    <span data-i18n="nav.how">How I work</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.educationAria" aria-label="Go to the Education section"
+                    href="#educacao" class="waves-effect waves-dark ">
+                    <i class="mdi-social-school small"></i>
+                    <span data-i18n="nav.education">Education</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.publicationsAria" aria-label="Go to the Publications section"
+                    href="#papers" class="waves-effect waves-dark ">
+                    <i class="mdi-action-book small"></i>
+                    <span data-i18n="nav.publications">Publications</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.contactAria" aria-label="Go to the Contact section" href="#contact"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-content-mail small"></i>
+                    <span data-i18n="nav.contact">Contact</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <nav class="hide-on-large only trigger z-depth-1">
+        <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+            class="button-collapse">
+            <i class="mdi-navigation-menu"></i>
+        </a>
+        <div class="name-title">
+            <a id="name" data-i18n-attr="aria-label:nav.homeAria" aria-label="Go to the top of the page" href="#main"
+                class="">
+                Marciano Saraiva
+            </a>
+            <span class="light" data-i18n="nav.role">Founder and Technical Director at i2Geo</span>
+        </div>
+    </nav>
+
+    <nav class="hide-on-large only">
+        <ul id="slide-out" class="side-nav">
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.aboutAria" aria-label="Go to the About section" href="#about"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-social-person small"></i><span data-i18n="nav.about">About</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.impactAria" aria-label="Go to the Impact section" href="#impacto"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-action-dashboard small"></i><span data-i18n="nav.impact">Impact</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.experienceAria" aria-label="Go to the Professional Experience section"
+                    href="#backgroud" class="waves-effect waves-dark ">
+                    <i class="mdi-action-trending-up small"></i><span data-i18n="nav.experience">Experience</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.resultsAria" aria-label="Go to the Results section" href="#projects"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-av-web small"></i><span data-i18n="nav.results">Results</span></a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.howAria" aria-label="Go to the How I work section" href="#habilidades"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-av-equalizer small"></i><span data-i18n="nav.how">How I work</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.educationAria" aria-label="Go to the Education section"
+                    href="#educacao" class="waves-effect waves-dark ">
+                    <i class="mdi-social-school small"></i><span data-i18n="nav.education">Education</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.publicationsAria" aria-label="Go to the Publications section"
+                    href="#papers" class="waves-effect waves-dark ">
+                    <i class="mdi-action-book small"></i><span data-i18n="nav.publications">Publications</span>
+                </a>
+            </li>
+            <li class="bold">
+                <a data-i18n-attr="aria-label:nav.contactAria" aria-label="Go to the Contact section" href="#contact"
+                    class="waves-effect waves-dark ">
+                    <i class="mdi-content-mail small"></i><span data-i18n="nav.contact">Contact</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content-->
+    <main id="main">
+        <section id="intro" class="section scrollspy hero-section">
+            <div class="hero-copy">
+                <p class="hero-kicker" data-i18n="hero.kicker">Product, data, and decisions in agribusiness</p>
+                <h2 data-i18n="hero.title">I turn satellite imagery into decisions for agriculture, ESG, and rural
+                    credit.</h2>
+                <p data-i18n="hero.lead">
+                    I am Marciano Saraiva, founder and technical director of i2Geo. I build i2Check — a geographic
+                    information system banks, insurers, and agribusiness companies use to read land use and
+                    environmental compliance from satellite imagery.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn waves-effect waves-light emerald" data-i18n="hero.ctaResults">See
+                        results</a>
+                    <a href="#contact" class="btn-flat waves-effect" data-i18n="hero.ctaContact">Get in touch</a>
+                </div>
+                <div class="hero-metrics" data-i18n-attr="aria-label:hero.metricsAria"
+                    aria-label="Professional summary">
+                    <span data-i18n-html="hero.years"><b>9+</b> years in geotechnology</span>
+                    <span data-i18n-html="hero.leadYears"><b>3–4</b> years leading product and team</span>
+                    <span data-i18n-html="hero.firstAuthor"><b>1st author</b> center pivots, 2020</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section scrollspy">
+            <h3 class="page-title" data-i18n="about.title">About</h3>
+            <div class="container flow-text">
+                <div class="card">
+                    <div class="card-content">
+                        <p data-i18n-html="about.p1">
+                            As founder and technical director of <a href="https://i2geo.com" target="_blank">i2Geo</a>,
+                            I build <b>i2Check</b>. i2Check reads land use and environmental compliance from satellite
+                            imagery and public territorial layers. Banks, insurers, and agribusiness companies use
+                            it for credit, insurance claims, and ESG.
+                        </p>
+                        <br>
+                        <p data-i18n-html="about.p2">
+                            The market often reads me through the technical stack. The track record rests on
+                            <b>products in production, teams led, credit and compliance decisions, and national-scale
+                                impact</b>
+                            — from Crop Monitor at Serasa Experian to MapBiomas land-use mapping.
+                        </p>
+                        <br>
+                        <p style="font-size: 1.1rem;"><b data-i18n="about.problemsTitle">Three problems I know how to
+                                solve:</b></p>
+                        <ul style="margin-top: 15px; margin-left: 5px;">
+                            <li style="margin-bottom: 20px; line-height: 1.6;">
+                                <i class="fa fa-bullseye emerald-text" style="color: #10b981; margin-right: 8px;"></i>
+                                <span data-i18n-html="about.problemCredit"><b>Agricultural credit and insurance
+                                        portfolios with no visibility into the crop season:</b>
+                                    I led Crop Monitor — from concept to Serasa Experian's commercial product — so
+                                    banks, cooperatives, and insurers can follow planting, crop development, and
+                                    harvest, cutting field visits, fraud, and surprise crop losses.</span>
+                            </li>
+                            <li style="margin-bottom: 20px; line-height: 1.6;">
+                                <i class="fa fa-users emerald-text" style="color: #10b981; margin-right: 8px;"></i>
+                                <span data-i18n-html="about.problemProduct"><b>A product stuck between the business and
+                                        engineering:</b> I worked as PM, PO, and technical lead at the same time. I
+                                    led one team of 14 (software development and geoprocessing), formed at Brain and
+                                    continued at Serasa Experian after the acquisition — Brain → Serasa — and delivered
+                                    Crop Monitor, the Deforestation Report, Property Valuation, the Loss Assessment
+                                    Report, and Historical Analysis of Rural Properties.</span>
+                            </li>
+                            <li style="margin-bottom: 20px; line-height: 1.6;">
+                                <i class="fa fa-globe emerald-text" style="color: #10b981; margin-right: 8px;"></i>
+                                <span data-i18n-html="about.problemRisk"><b>Environmental risk and compliance at country
+                                        scale:</b> I contributed to MapBiomas, Brazil's Fourth National Communication to
+                                    the UNFCCC, and irrigation maps used in public policy. Models with accuracy above
+                                    90% across the national territory, turned into day-to-day operations.
+                                    <b>First author:</b> center pivots (Remote Sensing, 2020) — the paper I published.
+                                    <b>Coauthor in the network:</b> MapBiomas, about 1,800
+                                    citations (Souza Jr. et al., Remote Sensing, 2020) — adoption of the shared
+                                    infrastructure, not a personal h-index.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="impacto" class="section scrollspy">
+            <h3 class="page-title" data-i18n="impact.title">Impact</h3>
+            <div class="container">
+                <div class="impact-grid">
+                    <div class="card impact-card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="impact.creditLabel">Credit and insurance</p>
+                            <h4 data-i18n="impact.creditTitle">Portfolio decisions backed by crop evidence</h4>
+                            <p data-i18n="impact.creditBody">
+                                Agro-environmental products used to monitor rural operations,
+                                anticipate crop failure, reduce field visits, and support credit approval
+                                and insurance claims.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card impact-card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="impact.leadershipLabel">Leadership</p>
+                            <h4 data-i18n="impact.leadershipTitle">Team, product, and delivery under the same mandate
+                            </h4>
+                            <p data-i18n="impact.leadershipBody">
+                                I translated client and executive demand into
+                                roadmap, architecture, and operations, while keeping data quality.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card impact-card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="impact.esgLabel">ESG and territory</p>
+                            <h4 data-i18n="impact.esgTitle">Compliance and traceability at scale</h4>
+                            <p data-i18n="impact.esgBody">
+                                Soy traceability at COAMO, deforestation, rural property valuation, and
+                                national mapping of land use and irrigation.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card impact-card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="impact.scienceLabel">Applied science</p>
+                            <h4 data-i18n="impact.scienceTitle">Research that became infrastructure</h4>
+                            <p data-i18n="impact.scienceBody">
+                                The center-pivot paper, where I am first author (99% precision), became a MapBiomas
+                                method. The land-use paper is a network article (Souza Jr. et al.): its citations
+                                measure adoption of that infrastructure.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="backgroud" class="section scrollspy">
+            <h3 class="page-title" data-i18n="experience.title">Professional Experience</h3>
+            <div class="container">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="row">
+                            <div class="col s12 m2">
+                                <img src="static/img/i2geo.png" class="responsive-img center-block" alt="i2Geo">
+                            </div>
+                            <div class="col s12 m10">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://i2geo.com" target="_blank" class="hoverline"
+                                            data-i18n="experience.i2geo.company">
+                                            i2Geo Geospatial Intelligence
+                                        </a>
+                                    </span>
+                                </p>
+                                <div data-i18n="experience.i2geo.role">Founder and Technical Director (Oct 2025 -
+                                    Present)</div>
+                            </div>
+                        </div>
+                        <p data-i18n="experience.i2geo.summary">I build i2Check at i2Geo: a geographic
+                            information system
+                            that reads land use and territorial compliance from satellite imagery, for banks,
+                            insurers, and agribusiness companies. The method is satellite imagery and computer
+                            vision.
+                        </p>
+                        <ul>
+                            <li data-i18n-html="experience.i2geo.b1">
+                                <b>What i2Geo builds:</b> i2Check reads land use and environmental compliance
+                                against public territorial layers, from satellite imagery. It is the system I build
+                                and operate.
+                            </li>
+                            <li data-i18n-html="experience.i2geo.b2">
+                                <b>For whom, and by what method:</b> banks, insurers, and agribusiness companies. The
+                                method is satellite time series and computer vision, including the center-pivot model I
+                                published as first author (Remote Sensing, 2020, 99% precision) and land-use models with
+                                accuracy above 90% at national scale.
+                            </li>
+                            <li data-i18n-html="experience.i2geo.b3">
+                                <b>What the operation delivers:</b> evidence of land use and environmental exposure
+                                for credit, insurance claims, property valuation, and ESG, without a field visit on
+                                every file.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-action"><span data-i18n="experience.i2geo.dates">Oct 2025 - Present</span></div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="row">
+                            <div class="col s12 m2">
+                                <img src="static/img/serasa_experian.png" class="responsive-img center-block"
+                                    alt="Serasa Experian">
+                            </div>
+                            <div class="col s12 m10">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://www.serasaexperian.com.br/solucoes/agro" target="_blank"
+                                            class="hoverline" data-i18n="experience.serasa.company">
+                                            Serasa Experian (acquired Brain Agriculture in March 2025)
+                                        </a>
+                                    </span>
+                                </p>
+                                <div data-i18n="experience.serasa.role">Solutions Consultant — Technical Lead (Apr 2025
+                                    - Sep 2025)
+                                </div>
+                            </div>
+                        </div>
+                        <p data-i18n="experience.serasa.summary">After the acquisition of Brain Agriculture, I continued
+                            to lead the agro-environmental solutions at Serasa Experian, aligning product, team, and
+                            operations with the company's rural-credit portfolio.</p>
+                        <ul>
+                            <li data-i18n-html="experience.serasa.b1">
+                                <b>Product P&amp;L continuity:</b> I kept Crop Monitor, the Deforestation Report,
+                                Property Valuation, the Loss Assessment Report, and Historical Analysis of Rural
+                                Properties as a commercial offering for banks, cooperatives, and insurers.
+                            </li>
+                            <li data-i18n-html="experience.serasa.b2">
+                                <b>The same team through the integration:</b> the one team of 14 I had built at Brain
+                                (4 developers and 10 geoprocessing analysts) moved with the acquisition, Brain → Serasa.
+                                I kept that team delivering with data quality.
+                            </li>
+                            <li data-i18n-html="experience.serasa.b3">
+                                <b>Credit and risk decisions:</b> Crop Monitor follows the production cycle with
+                                satellite and weather data to reduce field visits, anticipate crop failure, and mitigate
+                                fraud in rural operations.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-action"><span data-i18n="experience.serasa.dates">Apr 2025 - Sep 2025 |
+                            Remote</span></div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="row">
+                            <div class="col s12 m2">
+                                <img src="static/img/brain_agriculture.jpg" class="responsive-img center-block"
+                                    alt="Brain Agriculture">
+                            </div>
+                            <div class="col s12 m10">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://www.brain.agr.br" target="_blank" class="hoverline">
+                                            Brain Agriculture
+                                        </a>
+                                    </span>
+                                </p>
+                                <div data-i18n="experience.brain.roleLead">Solutions Consultant — Technical Lead (Jul
+                                    2022 - Mar 2025)
+                                </div>
+                                <div data-i18n="experience.brain.roleSenior">Senior Software Development Analyst (Oct
+                                    2021 - Jun 2022)</div>
+                            </div>
+                        </div>
+                        <p data-i18n="experience.brain.summary">I built Brain's agro-environmental product line, from
+                            the hypothesis to the product running in production at Serasa Experian. I grew from
+                            technical leadership into a PM/PO role with a mandate over the team and delivery.</p>
+                        <ul>
+                            <li data-i18n-html="experience.brain.b1">
+                                <b>Crop Monitor:</b> I led the creation and rollout of the crop-monitoring product using
+                                satellite imagery, weather, and AI, now a Serasa Experian offering for rural-credit
+                                portfolios.
+                            </li>
+                            <li data-i18n-html="experience.brain.b2">
+                                <b>Decision portfolio:</b> I led the Deforestation Report, Property Valuation, the Loss
+                                Assessment Report, and Historical Analysis of Rural Properties — problems of risk, ESG,
+                                and pricing, delivered as software.
+                            </li>
+                            <li data-i18n-html="experience.brain.b3">
+                                <b>One team, later Serasa:</b> I built and led a single multidisciplinary team of 14
+                                (4 developers and 10 geoprocessing analysts) and defined an architecture that can ingest
+                                imagery at volume, classify it with AI, and return results at the client's pace. That
+                                same team continued at Serasa Experian after the acquisition.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-action"><span data-i18n="experience.brain.dates">Oct 2021 - Mar 2025 |
+                            Remote</span></div>
+                </div>
+
+                <div class="card">
+                    <div class="card-content">
+                        <div class="row">
+                            <div class="col s12 m2">
+                                <img src="static/img/agrosatelite.png" class="responsive-img center-block"
+                                    alt="Agrosatélite">
+                            </div>
+                            <div class="col s12 m10">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://agrosatelite.com.br" target="_blank"
+                                            class="hoverline">Agrosatélite Geotecnologia Aplicada Ltda.</a></span>
+                                </p>
+                                <div data-i18n="experience.agro.roleSenior">Senior Software Development Analyst (Oct
+                                    2019 - Sep 2021)</div>
+                                <div data-i18n="experience.agro.roleMid">Mid-Level Software Development Analyst (May
+                                    2018 - Sep 2019)</div>
+                                <div data-i18n="experience.agro.roleTrainee">Software Development Analyst, Trainee (Aug
+                                    2017 - Apr 2018)</div>
+                            </div>
+                        </div>
+                        <p data-i18n="experience.agro.summary">I took part in projects of national and international
+                            scope (MapBiomas, UNFCCC, NexGenMap) that left the paper and became data used by government,
+                            banks, and agribusiness companies.</p>
+                        <ul>
+                            <li data-i18n-html="experience.agro.b1">
+                                <b>SIMFaz 2.0:</b> technical leadership of the farm-monitoring platform for
+                                environmental, social, and financial risk — used by banks, insurers, and agribusiness in
+                                land appraisal and credit.
+                            </li>
+                            <li data-i18n-html="experience.agro.b2">
+                                <b>Soy traceability (COAMO):</b> I designed and delivered the portal end to end, from
+                                the origin of the soy to market sustainability and compliance criteria.
+                            </li>
+                            <li data-i18n-html="experience.agro.b3">
+                                <b>Territorial infrastructure:</b> deep-learning models with 99% precision for center
+                                pivots (the basis of MapBiomas irrigation mapping) and land-use series for 1985–2018
+                                with accuracy above 91%.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-action"><span data-i18n="experience.agro.dates">Aug 2017 - Sep 2021 |
+                            Florianópolis, SC, Brazil</span></div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="projects" class="section scrollspy">
+            <h3 class="page-title" data-i18n="projects.title">Results and deliverables</h3>
+            <div class="container-fluid">
+                <div class="row">
+
+                    <!-- Crop Monitor -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.crop.alt" alt="Crop Monitor product screen"
+                                    src="static/img/serasa-experian-crop-monitor.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span data-i18n="projects.crop.title">Crop
+                                        Monitor</span><i class="mdi-navigation-more-vert right"></i></span>
+                                <p data-i18n="projects.crop.summary">A Serasa Experian product for banks, cooperatives,
+                                    and insurers to follow the crop cycle and the risk in a rural portfolio.</p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.crop.body">
+                                    I led Crop Monitor from the hypothesis to the commercial product. The system
+                                    combines satellite imagery, weather, and AI to flag emergence, crop type, harvest
+                                    proximity, and harvest start — reducing field visits, anticipating crop failure, and
+                                    mitigating fraud. I worked as technical lead, PM, and PO, managing the team and data
+                                    quality at scale.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://www.serasaexperian.com.br/solucoes/crop-monitor/" target="_blank"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.crop.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View Crop Monitor online">
+                                        <i class="fa fa-external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MapBiomas -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.mapbiomas.alt" alt="MapBiomas website"
+                                    src="static/img/mapbiomas.jpg" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.mapbiomas.title">MapBiomas</span><i
+                                        class="mdi-navigation-more-vert right"></i></span>
+                                <p data-i18n="projects.mapbiomas.summary">Brazil's annual land-use series, now data
+                                    infrastructure for policy, credit, and research.</p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.mapbiomas.body">
+                                    From 2017 to 2021, I mapped agriculture and planted forests across Brazil with
+                                    Landsat imagery from 1984 onward. I am a coauthor, not the first author, of the
+                                    MapBiomas network paper in Remote Sensing (2020, Souza Jr. et al.). Its roughly
+                                    1,800 citations measure adoption of that infrastructure, not a personal citation
+                                    count. The data left the lab and now guides environmental monitoring, rural credit,
+                                    and territorial management.
+                                </p>
+                                <div class="card-action">
+                                    <a href="http://mapbiomas.org" target="_blank" data-position="top"
+                                        data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.mapbiomas.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Visit the MapBiomas website"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"><i
+                                            class="fa fa-external-link"></i></a>
+                                    <a href="https://github.com/saraivaufc/mapbiomas" target="_blank"
+                                        data-position="top" data-tooltip="View code"
+                                        data-i18n-attr="aria-label:projects.mapbiomas.codeAria|data-tooltip:projects.viewCode"
+                                        aria-label="Open the MapBiomas project repository on GitHub"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"><i
+                                            class="fa fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Fourth National Communication -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.unfccc.alt"
+                                    alt="Cover of Brazil's Fourth National Communication to the UNFCCC"
+                                    src="static/img/Fourth National Communication of Brazil to the UNFCCC.png"
+                                    class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.unfccc.title">Brazil's Fourth National Communication to the
+                                        UNFCCC</span><i class="mdi-navigation-more-vert right"></i></span>
+                                <p data-i18n="projects.unfccc.summary">Brazil's official greenhouse-gas inventory for
+                                    the land-use sector, submitted to the UN Climate Convention.</p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.unfccc.body">
+                                    I led the satellite-image processing that fed the greenhouse-gas emission and
+                                    removal matrices for the land-use sector (1994, 2002, 2005, 2010, and 2016), used in
+                                    Chapter 2 of Brazil's Fourth National Communication to the UNFCCC — the country's
+                                    official climate report.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://unfccc.int/documents/267657?gclid=Cj0KCQiAhomtBhDgARIsABcaYymne4ZMzlhMQjiCsqwCvtRyu78yNHf7HxUKuj9aTum8yCghHm0W0pUaAolXEALw_wcB"
+                                        target="_blank" data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.unfccc.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Open the UNFCCC document"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"><i
+                                            class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- NexGenMap -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light"><img
+                                    data-i18n-attr="alt:projects.nexgen.alt" alt="NextGenMap"
+                                    src="static/img/nexgenmap.png" class="activator"></div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline">
+                                    <span data-i18n="projects.nexgen.title">NextGenMap</span><i
+                                        class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.nexgen.summary">
+                                    A partnership of Planet, MapBiomas, Google, and the Moore Foundation for the next
+                                    generation of tropical-forest monitoring.
+                                </p>
+                            </div>
+                            <div class="card-reveal"><span class="card-title"><span
+                                        data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.nexgen.body">
+                                    I led the mapping of irrigation pivots and urban infrastructure in NexGenMap. The
+                                    initiative produced the method MapBiomas later adopted for irrigation, and it
+                                    supported detection of deforestation and land-use change with daily high-resolution
+                                    imagery — input for conservation policy.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://medium.com/planet-stories/a-turning-point-in-tropical-forest-monitoring-f7b693f69417"
+                                        target="_blank" data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.nexgen.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Read the NextGenMap article"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                    <a href="https://github.com/NexGenMap" target="_blank" data-position="top"
+                                        data-tooltip="View code"
+                                        data-i18n-attr="aria-label:projects.nexgen.codeAria|data-tooltip:projects.viewCode"
+                                        aria-label="Open the NexGenMap repository on GitHub"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Center pivots -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.pivots.alt"
+                                    alt="Automatic detection of center-pivot irrigation systems"
+                                    src="static/img/automatic_detection_center_pivot_irrigation_systems.jpg"
+                                    class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.pivots.title">Automatic Detection of Center-Pivot Irrigation
+                                        Systems</span><i class="mdi-navigation-more-vert right"></i></span>
+                                <p data-i18n="projects.pivots.summary">A national irrigation-mapping method, with 99%
+                                    precision, adopted as a reference by MapBiomas.</p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.pivots.body">
+                                    I published, as first author, the method for automatic detection of center-pivot
+                                    irrigation systems (Remote Sensing, 2020): 99% precision, 88% recall, and more than
+                                    42,000 PlanetScope images. The work is cited as the basis for MapBiomas irrigation
+                                    mapping and for water-demand studies, from Brazilian public policy to the Zambezi
+                                    River Basin.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://github.com/saraivaufc/instance-segmentation-maskrcnn"
+                                        target="_blank"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.pivots.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View the center-pivot detection code">
+                                        <i class="fa fa-external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SIMFaz -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.simfaz.alt" alt="SIMFaz platform"
+                                    src="static/img/simfaz.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.simfaz.title">SIMFaz</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.simfaz.summary">
+                                    Geographic intelligence for credit, insurance, and appraisal of rural properties.
+                                </p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.simfaz.body">
+                                    As technical lead, I delivered SIMFaz 2.0: three modules — Environmental and Social,
+                                    Land Appraisal, and Agricultural Monitoring — so banks, insurers, and agribusiness
+                                    companies can decide risk, value, and compliance of rural properties with satellite
+                                    and weather data, on the timeline of the operation.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://simfaz.agrosatelite.com.br/" target="_blank" data-position="top"
+                                        data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.simfaz.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Visit the SIMFaz website"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- COAMO traceability -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.coamo.alt" alt="COAMO soy traceability portal"
+                                    src="static/img/rastreabilidade.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span data-i18n="projects.coamo.title">Soy
+                                        Traceability Portal — COAMO</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.coamo.summary">
+                                    Traced soy origin for sustainability and market compliance.
+                                </p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.coamo.body">
+                                    I delivered the COAMO portal from scratch: integrated databases, a
+                                    soy-identification model, and a web platform. The cooperative can trace the origin
+                                    of the grain against sustainability criteria, from the farm to the market.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://trace.coamo.com.br" target="_blank" data-position="top"
+                                        data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.coamo.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Visit the COAMO traceability portal"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Sugarcane -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.sugarcane.alt" alt="Irrigated sugarcane survey"
+                                    src="static/img/levantamento_cana_de_acucar_irrigada.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline">
+                                    <span data-i18n="projects.sugarcane.title">Survey of irrigation and fertigation in
+                                        Brazilian sugarcane</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.sugarcane.body">
+                                    I implemented the method for identifying irrigated and fertigated sugarcane areas in
+                                    Brazil. This first-of-its-kind map became a reference for the sugar-energy sector
+                                    and for water-resource management in the supply chain.
+                                </p>
+                                <div class="card-action">
+                                    <a href="static/publications/LEVANTAMENTO_CANA_DE_ACUCAR_IRRIGADA_FERTIRRIGADA_BRASIL.pdf"
+                                        target="_blank" data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.sugarcane.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View the sugarcane irrigation survey"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!-- SSEBop estimates -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.ssebop.alt" alt="Actual evapotranspiration map"
+                                    src="static/img/ssebop.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline">
+                                    <span data-i18n="projects.ssebop.title">Actual Evapotranspiration Estimates from
+                                        Remote Sensing in Brazil</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.ssebop.body">
+                                    I brought the SSEBop model to the national territory on Google Earth Engine, with
+                                    local adaptation and validation. The result is country-scale water monitoring — data
+                                    for water management, irrigation, and policy.
+                                </p>
+                                <div class="card-action">
+                                    <a href="static/publications/ESTIMATIVAS_DE_EVAPOTRANSPIRACAO_REAL_POR_SENSORIAMENTO_REMOTO.pdf"
+                                        target="_blank" data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.ssebop.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View the SSEBop publication"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Irrigation hubs -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.poles.alt"
+                                    alt="Cover of the irrigated-agriculture hubs publication"
+                                    src="static/img/polos_irrigacao.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline">
+                                    <span data-i18n="projects.poles.title">National hubs of irrigated agriculture</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.poles.body">
+                                    I implemented the method that identified Brazil's main irrigation hubs. The map now
+                                    supports public policy and strategic water management.
+                                </p>
+                                <div class="card-action">
+                                    <a href="static/publications/Polos nacionais de agricultura irrigada_ mapeamento de áreas irrigadas com imagens de satélite.pdf"
+                                        target="_blank" data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.poles.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View the irrigated-agriculture hubs publication"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flood analysis -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.floods.alt"
+                                    alt="Geospatial analysis of the 2024 floods in southern Brazil"
+                                    src="static/img/Geospatial Analysis of Flood Impacts in Southern Brazil – 2024.jpg"
+                                    class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.floods.title">Geospatial Analysis of Flood Impacts in
+                                        Southern Brazil, 2024</span><i
+                                        class="mdi-navigation-more-vert right"></i></span>
+                                <p data-i18n="projects.floods.summary">An estimate of flooded area and agricultural
+                                    losses for decisions in an emergency.</p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.floods.body">
+                                    I led the analysis of the 2024 floods in the Jacuí and Guaíba basins, combining
+                                    satellite imagery, thematic maps, and official data. The result quantified affected
+                                    crops and storage structures — input for rapid loss assessment, insurance, and
+                                    public response.
+                                </p>
+                                <div class="card-action">
+                                    <a href="static/publications/Impacto das inundações nas lavouras e estruturas de armazenamento do RS.pdf"
+                                        target="_blank"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.floods.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="View the flood impact report">
+                                        <i class="fa fa-external-link"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SSEBop app -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.ssebopApp.alt" alt="SSEBop application"
+                                    src="static/img/ssebop_app.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline">
+                                    <span data-i18n="projects.ssebopApp.title">SSEBop Application</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.ssebopApp.summary">
+                                    A National Water and Sanitation Agency (ANA) tool for estimating actual
+                                    evapotranspiration in Brazil.
+                                </p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.ssebopApp.body">
+                                    I delivered to ANA, Brazil's National Water and Sanitation Agency, an operational
+                                    application for actual evapotranspiration at national scale. The data left the paper
+                                    and entered the routine of the people who manage water in the country.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://ssebop.users.earthengine.app/view/ssebop-v101" target="_blank"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.ssebopApp.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Open the SSEBop application"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ALERTAS -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.alerts.alt" alt="Alertas deforestation application"
+                                    src="static/img/alertas.png" class="activator">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.alerts.title">Alertas Application</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.alerts.summary">
+                                    An operational view of INPE deforestation alerts for enforcement and conservation.
+                                </p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.alerts.body">
+                                    I integrated satellite imagery and INPE alerts into a near-real-time monitoring
+                                    application, so the alert leaves the spreadsheet and reaches the screen of the
+                                    people doing enforcement.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://saraiva.users.earthengine.app/view/alertas" target="_blank"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.alerts.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Open the Alertas application"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GEODESCOMPLICADO -->
+                    <div class="col s12 m6 l4">
+                        <div class="card medium">
+                            <div class="card-image waves-effect waves-block waves-light">
+                                <img data-i18n-attr="alt:projects.geodescomplicado.alt"
+                                    alt="GeoDescomplicado, a geoprocessing blog"
+                                    src="static/img/geodescomplicado.png" class="activator fit-contain">
+                            </div>
+                            <div class="card-content">
+                                <span class="card-title activator hoverline"><span
+                                        data-i18n="projects.geodescomplicado.title">GeoDescomplicado</span>
+                                    <i class="mdi-navigation-more-vert right"></i>
+                                </span>
+                                <p data-i18n="projects.geodescomplicado.summary">
+                                    A geoprocessing blog I created in 2024.
+                                </p>
+                            </div>
+                            <div class="card-reveal">
+                                <span class="card-title"><span data-i18n="projects.impact">Impact</span><i
+                                        class="mdi-navigation-close right"></i></span>
+                                <p data-i18n="projects.geodescomplicado.body">
+                                    I write GeoDescomplicado to make geographic information systems easier to apply.
+                                    The posts cover the methods I use: SIRGAS 2000 and WGS 84, what a projection
+                                    actually conserves, Cloud Optimized GeoTIFF and GDAL, Sentinel-2 cloud masks in
+                                    Google Earth Engine, elevation models, and satellite imagery.
+                                </p>
+                                <div class="card-action">
+                                    <a href="https://geodescomplicado.com/" target="_blank"
+                                        data-position="top" data-tooltip="View online"
+                                        data-i18n-attr="aria-label:projects.geodescomplicado.aria|data-tooltip:projects.viewOnline"
+                                        aria-label="Visit the GeoDescomplicado blog"
+                                        class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                        <i class="fa fa-external-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="section scrollspy">
+            <h3 class="page-title" data-i18n="skills.title">How I work</h3>
+            <div class="container">
+                <div class="capability-grid">
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="skills.productLabel">Product</p>
+                            <h4 data-i18n="skills.productTitle">PM and PO for agro-environmental solutions</h4>
+                            <p data-i18n="skills.productBody">
+                                I frame the business problem, prioritize what changes the client's decision, and carry
+                                the roadmap through to the product in production.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="skills.peopleLabel">People</p>
+                            <h4 data-i18n="skills.peopleTitle">Leadership of multidisciplinary teams</h4>
+                            <p data-i18n="skills.peopleBody">
+                                One team, Brain → Serasa: 14 people in development and geoprocessing, continuous
+                                delivery, and data quality.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="skills.decisionLabel">Decision</p>
+                            <h4 data-i18n="skills.decisionTitle">Credit, risk, ESG, and territory</h4>
+                            <p data-i18n="skills.decisionBody">
+                                I turn satellite data into evidence for credit approval, insurance claims, property
+                                valuation, traceability, and compliance.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <p class="impact-label" data-i18n="skills.scaleLabel">Scale</p>
+                            <h4 data-i18n="skills.scaleTitle">National-scale data architecture</h4>
+                            <p data-i18n="skills.scaleBody">
+                                Imagery pipelines, AI, and a digital product able to operate across all of Brazil with
+                                accuracy above 90%.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card stack-card">
+                    <div class="card-content">
+                        <h4 data-i18n="skills.toolsTitle">Tools I use to deliver</h4>
+                        <p class="stack-note" data-i18n="skills.toolsNote">
+                            These tools keep the operation running. The positioning is the decision they support.
+                        </p>
+                        <p class="stack-list">
+                            Python · Django · Google Earth Engine · TensorFlow · GDAL ·
+                            PostgreSQL · Angular · Docker
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="educacao" class="section scrollspy">
+            <h3 class="page-title" data-i18n="education.title">Education</h3>
+            <div class="container">
+                <div class="card">
+                    <div class="card-content education-compact">
+                        <p data-i18n="education.intro">
+                            Education supports how I reason about the systems I build.
+                        </p>
+                        <ul>
+                            <li data-i18n-html="education.pucAi">
+                                <b>PUC Minas (Pontifical Catholic University of Minas Gerais), 2020–2021</b> —
+                                Postgraduate specialization in Artificial Intelligence and Machine Learning.
+                                <a target="_blank"
+                                    href="static/publications/MAPEAMENTO INTRA-ANUAL DO USO E COBERTURA DA TERRA UTILIZANDO INTELIGENCIA ARTIFICIAL E SENSORIAMENTO REMOTO.pdf">Capstone:
+                                    intra-annual land-use mapping</a>.
+                            </li>
+                            <li data-i18n-html="education.pucData">
+                                <b>PUC Minas (Pontifical Catholic University of Minas Gerais), 2019–2020</b> —
+                                Postgraduate specialization in Data Science and Big Data.
+                                <a target="_blank"
+                                    href="static/publications/PREVISAO DA TEMPERATURA DO AR NO BRASIL UTILIZANDO ESTACOES METEOROLOGICAS.pdf">Capstone:
+                                    air-temperature forecasting in Brazil</a>.
+                            </li>
+                            <li data-i18n-html="education.ufc">
+                                <b>Federal University of Ceará, 2013–2016</b> — Bachelor of Information Systems.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="papers" class="section scrollspy">
+            <h3 class="page-title" data-i18n="papers.title">Research that became operations</h3>
+            <div class="container">
+                <div class="card papers-intro">
+                    <div class="card-content">
+                        <p data-i18n="papers.intro">
+                            Two different contributions. First author: center pivots (Remote Sensing, 2020) — the
+                            paper I published. Coauthor in the network: the MapBiomas land-use
+                            paper (Souza Jr. et al.) has about 1,800 citations — adoption of the shared infrastructure,
+                            not a personal h-index.
+                        </p>
+                        <p>
+                            <a data-i18n-attr="aria-label:papers.scholarAria|data-tooltip:papers.scholarTooltip"
+                                aria-label="View Marciano Saraiva's publications on Google Scholar"
+                                href="https://scholar.google.com.br/citations?user=Dp2Nx-AAAAAJ" target="_blank"
+                                rel="noopener noreferrer" data-position="top" data-tooltip="Google Scholar profile"
+                                class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                <i class="fa fa-graduation-cap"></i>
+                            </a>
+                            <a data-i18n="papers.scholarLink"
+                                href="https://scholar.google.com.br/citations?user=Dp2Nx-AAAAAJ" class="hoverline"
+                                target="_blank" rel="noopener noreferrer">scholar.google.com — profile</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card">
+                            <div class="card-content">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://doi.org/10.3390/rs12030558" target="_blank" class="hoverline"
+                                            data-i18n="papers.pivotTitle">
+                                            Automatic Mapping of Center Pivot Irrigation Systems from Satellite Images
+                                            Using Deep Learning
+                                        </a>
+                                    </span>
+                                </p>
+                                <p class="paper-kicker" data-i18n="papers.pivotKicker">First author · Remote Sensing,
+                                    2020 · 99% precision</p>
+                                <p class="text-justify" data-i18n="papers.pivotBody">
+                                    This is my paper as first author, separate from the MapBiomas network article. A
+                                    method for automatic mapping of center pivots using more than 42,000 PlanetScope
+                                    images. 99% precision, 88% recall. It became the reference for MapBiomas irrigation
+                                    mapping and for water-demand studies in Brazil and in the Zambezi River Basin.
+                                </p>
+                                <p>
+                                    <b>DOI:</b> <a href="https://doi.org/10.3390/rs12030558"
+                                        target="_blank">10.3390/rs12030558</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card">
+                            <div class="card-content">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://doi.org/10.3390/rs12172735" target="_blank" class="hoverline"
+                                            data-i18n="papers.landUseTitle">
+                                            Reconstructing Three Decades of Land Use and Land Cover Changes in Brazilian
+                                            Biomes with Landsat Archive and Earth Engine
+                                        </a>
+                                    </span>
+                                </p>
+                                <p class="paper-kicker" data-i18n="papers.landUseKicker">Coauthor in the network · Souza
+                                    Jr.
+                                    et al. · Remote Sensing, 2020 · ~1,800 citations</p>
+                                <p class="text-justify" data-i18n="papers.landUseBody">
+                                    Annual land-use and land-cover series for Brazil (1985–2017), produced by the
+                                    MapBiomas network. I am one coauthor on a long author list. The roughly 1,800
+                                    citations measure adoption of that infrastructure, not a personal citation count.
+                                    The data left the paper and became infrastructure for environmental monitoring,
+                                    rural credit, and territorial management.
+                                </p>
+                                <p>
+                                    <b>DOI:</b> <a href="https://doi.org/10.3390/rs12172735"
+                                        target="_blank">10.3390/rs12172735</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card">
+                            <div class="card-content">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="https://doi.org/10.1016/j.gsd.2025.101421" target="_blank"
+                                            class="hoverline">
+                                            Zambezi River Basin aquifer systems: Opportunities and challenges in using
+                                            freely available data sources and groundwater flow modelling for spatial
+                                            exploratory analysis
+                                        </a>
+                                    </span>
+                                </p>
+                                <p class="paper-kicker" data-i18n="papers.zambeziKicker">Elsevier, 2025 · international
+                                    application of the center-pivot method</p>
+                                <p class="text-justify" data-i18n="papers.zambeziBody">
+                                    The center-pivot mapping I published in 2020 was used to estimate irrigation water
+                                    demand and to separate surface water from groundwater in the Zambezi River Basin —
+                                    the Brazilian method operating outside Brazil.
+                                </p>
+                                <p>
+                                    <b>DOI:</b> <a href="https://doi.org/10.1016/j.gsd.2025.101421"
+                                        target="_blank">10.1016/j.gsd.2025.101421</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col s12">
+                        <div class="card">
+                            <div class="card-content">
+                                <p>
+                                    <span class="card-title">
+                                        <a href="http://dx.doi.org/10.29327/xix-sbsr.a1" target="_blank"
+                                            class="hoverline" data-i18n="papers.mosaicTitle">
+                                            Construction of Normalized Temporal Mosaics from Planet Imagery
+                                        </a>
+                                    </span>
+                                </p>
+                                <p class="paper-kicker" data-i18n="papers.mosaicKicker">NexGenMap · SBSR, 2019</p>
+                                <p class="text-justify" data-i18n="papers.mosaicBody">
+                                    Preprocessing and temporal mosaics of Planet imagery for land-use mapping and
+                                    detection of landscape disturbance — the data layer that preceded high-frequency
+                                    monitoring in Brazil.
+                                </p>
+                                <p>
+                                    <b>DOI:</b> <a href="http://dx.doi.org/10.29327/xix-sbsr.a1"
+                                        target="_blank">10.29327/xix-sbsr.a1</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section scrollspy full-height">
+            <h3 class="page-title" data-i18n="contact.title">Contact</h3>
+            <div class="container">
+                <div class="card">
+                    <div class="card-content">
+                        <p class="contact-lead" data-i18n="contact.lead">
+                            Conversations with partners and operators about the geospatial work I do for credit,
+                            risk, and ESG.
+                        </p>
+                        <p>
+                            <a data-i18n-attr="aria-label:contact.linkedinAria|data-tooltip:contact.linkedinAria"
+                                aria-label="View Marciano Saraiva on LinkedIn" href="https://linkedin.com/in/saraivadev"
+                                target="_blank" data-position="top" data-tooltip="View Marciano Saraiva on LinkedIn"
+                                class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                            <a data-i18n-attr="alt:contact.linkedinAlt" alt="My LinkedIn"
+                                href="http://linkedin.com/in/saraivadev" class="hoverline"
+                                target="_blank">linkedin.com/in/saraivadev</a>
+                        </p>
+                        <p>
+                            <a data-i18n-attr="aria-label:contact.emailAria|data-tooltip:contact.emailAria"
+                                aria-label="Email Marciano Saraiva" href="mailto:marciano@i2geo.com" target="_blank"
+                                data-position="top" data-tooltip="Email Marciano Saraiva"
+                                class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                <i class="fa fa-envelope"></i>
+                            </a>
+                            <a data-i18n-attr="alt:contact.emailAlt" alt="My email" href="mailto:marciano@i2geo.com"
+                                class="hoverline" target="_blank">marciano@i2geo.com</a>
+                        </p>
+                        <p>
+                            <a data-i18n-attr="aria-label:contact.githubAria|data-tooltip:contact.githubAria"
+                                aria-label="View Marciano Saraiva on GitHub" href="https://github.com/saraivaufc"
+                                target="_blank" data-position="top" data-tooltip="View Marciano Saraiva on GitHub"
+                                class="btn-floating btn-large waves-effect waves-light emerald tooltipped">
+                                <i class="fa fa-github"></i>
+                            </a>
+                            <a data-i18n-attr="alt:contact.githubAlt" alt="My GitHub"
+                                href="http://github.com/saraivaufc" class="hoverline"
+                                target="_blank">github.com/saraivaufc</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+    <!-- jQuery-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+    <!-- Materialize - Compiled and minified JavaScript-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
+
+    <script>
+        // Materialize - Initializers
+        $(document).ready(function () {
+            $('.scrollspy').scrollSpy();
+            // Initialize collapse button
+            $(".button-collapse").sideNav({
+                menuWidth: 275, // Default is 240
+                edge: 'left', // Choose the horizontal origin
+                closeOnClick: true // Closes side-nav on <a> clicks, useful for Angular/Meteor
+            }
+            );
+        });
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-W2FTDTJQ9G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-W2FTDTJQ9G');
+    </script>
+
+    <!-- Three JS -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@v0.167.0/build/three.webgpu.js",
+                "three/tsl": "https://cdn.jsdelivr.net/npm/three@v0.167.0/build/three.webgpu.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.167.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <script src="static/i18n/translations.js"></script>
+    <script src="static/js/i18n.js"></script>
+    <script src="static/js/main.js" type="module"></script>
+
+    <style></style>
+</body>
+
+</html>
